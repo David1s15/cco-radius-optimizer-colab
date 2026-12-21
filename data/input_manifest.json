@@ -1,0 +1,42 @@
+{
+  "xml_sha256": {
+    "tree_2D_01.xml": "9efeccce6dcda91e4fc8bcf46ba62fa506b51283f88a282d0393405870cea227",
+    "tree_2D_02.xml": "183ed42ce4c23e9148a66e4c9b7d383d0c8324607fa345fadfb0a2fff90bb5a8",
+    "tree_2D_03.xml": "5e2708efb3cb83af89801ee55ed5d697bccb49ebad32b480aded17af69c7f6a9",
+    "tree_2D_04.xml": "63087661f3edaf77115f52616450511faa61fe4767e01ef07f97c8004d15fa43",
+    "tree_2D_05.xml": "317da36dc2a66aad8445d501d5718d228ae3c32ca5aa26e702546bf2a2431bf8",
+    "tree_3D_01.xml": "431e4db24a7071d5a53d81a6b4c56a68217ecb26585b5b958b62fced396e591a",
+    "tree_3D_02.xml": "c17438b649528e26b1e0738f256d46549ceff4c4bdc015522be301b762030996",
+    "tree_3D_03.xml": "694ea535eda9b2d72196fdc3d704789c3d49b6782dc00c531488f189c2afa13d",
+    "tree_3D_04.xml": "3e3ddd9a5047f151b9efd04e6188909ad2f8e40767af95f85cc8a1e5e5bf7b92",
+    "tree_3D_05.xml": "af2a9bc90dca040bb3e3f64b42bb7b62d4e6e527642350237811d52befa766c8"
+  },
+  "reference_sweeps": {
+    "2D": {
+      "file": "sweep_2D.csv.gz",
+      "original_file": "sweep_2D.csv",
+      "sha256_uncompressed": "f0f5c97905c23de448a47b5f0b6f741cf50229ce01747cd274f76c2cb19a1ae8",
+      "rows": 57053,
+      "trees": [
+        "tree_2D_01.xml",
+        "tree_2D_02.xml",
+        "tree_2D_03.xml",
+        "tree_2D_04.xml",
+        "tree_2D_05.xml"
+      ]
+    },
+    "3D": {
+      "file": "sweep_3D.csv.gz",
+      "original_file": "sweep_3D.xls",
+      "sha256_uncompressed": "0fb781d655cdee60338cbc6d32d42b566a92edd356f5ee527163efca9f800bc3",
+      "rows": 53321,
+      "trees": [
+        "tree_3D_01.xml",
+        "tree_3D_02.xml",
+        "tree_3D_03.xml",
+        "tree_3D_04.xml",
+        "tree_3D_05.xml"
+      ]
+    }
+  }
+}
